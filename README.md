@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Mohd-Aftab-11/Leetcode-Java/tree/master/0048-rotate-image) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Mohd-Aftab-11/Leetcode-Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mohd-Aftab-11/Leetcode-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/Mohd-Aftab-11/Leetcode-Java/tree/master/1254-number-of-closed-islands) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Mohd-Aftab-11/Leetcode-Java/tree/master/0048-rotate-image) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Mohd-Aftab-11/Leetcode-Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mohd-Aftab-11/Leetcode-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/Mohd-Aftab-11/Leetcode-Java/tree/master/0836-rectangle-overlap) |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Mohd-Aftab-11/Leetcode-Java/tree/master/0048-rotate-image) |
 | [1254-number-of-closed-islands](https://github.com/Mohd-Aftab-11/Leetcode-Java/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Mohd-Aftab-11/Leetcode-Java/tree/master/1267-count-servers-that-communicate) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Mohd-Aftab-11/Leetcode-Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
